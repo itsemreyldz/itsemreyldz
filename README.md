@@ -20,7 +20,7 @@ Windows için yerel öncelikli, sunucusuz masaüstü tarayıcısı. Yer imleri, 
 | Araçlar | Gamer Pulse oyun modu, gece modu, yerel OCR, QR köprüsü, yer imi aktarma |
 | Dağıtım | Ed25519 imzalı güncelleme, SHA-256 doğrulaması, AGPL-3.0 açık kaynak |
 
-[Kaynak kodu](https://github.com/itsemreyldz/kuzgun) · [Son sürümü indir](https://github.com/itsemreyldz/kuzgun/releases/latest) · [Sürüm notları](https://github.com/itsemreyldz/kuzgun/releases)
+[Ürün sayfası](https://kuzgun.itsemreyldz.workers.dev) · [Kaynak kodu](https://github.com/itsemreyldz/kuzgun) · [Son sürümü indir](https://github.com/itsemreyldz/kuzgun/releases/latest) · [Sürüm notları](https://github.com/itsemreyldz/kuzgun/releases)
 
 ## VEBLEN
 
