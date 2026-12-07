@@ -1,6 +1,6 @@
 # Emre Yıldız
 
-**Founder & Systems Architect** — VEBLEN Financial Intelligence Terminal
+**Founder & Systems Architect** — VEBLEN Financial Intelligence Terminal · KUZGUN Privacy Browser
 
 ![KUZGUN güncel sürüm](https://img.shields.io/github/v/release/itsemreyldz/kuzgun?label=KUZGUN&labelColor=111419&color=1E222A&style=flat-square)
 ![Güncel sürüm](https://img.shields.io/github/v/release/itsemreyldz/veblen-releases?label=VEBLEN&labelColor=111419&color=1E222A&style=flat-square)
